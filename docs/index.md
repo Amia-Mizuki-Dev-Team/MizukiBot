@@ -20,13 +20,13 @@ hero:
 
 features:
   - title: PJSK
-    details: 查询、榜单、绑定、卡牌、歌曲、MySekai、后端路由与车队相关能力。
+    details: 修复中，已确认问题来源，预计下一个版本更新后恢复可用。
     link: /features/pjsk
   - title: 舞萌 DX
     details: B50、AP50、成绩查询与同步、曲库检索、分析和服务状态。
     link: /features/maimai
   - title: 中二节奏
-    details: B30、歌曲信息和谱面查询。
+    details: 修复中，已确认问题来源，预计下一个版本更新后恢复可用。
     link: /features/chunithm
   - title: 群聊与互动
     details: 欢迎、群管理、经济、统计、播报、表情和常用工具。
@@ -42,6 +42,10 @@ features:
 <div class="home-section mzk-home-overview">
 
 ## 官方帮助入口
+
+::: warning PJSK 与中二节奏维护公告（2026-12-08）
+目前已确认问题来源，正在进行修复，预计将在下一个版本更新后恢复可用。具体恢复情况以[服务公告](/service-announcements)为准。
+:::
 
 **Amia_晓山瑞希** 是由 **Amia-Mizuki Dev Team** 维护的 QQ Bot 与插件集合。当前公开能力主要覆盖 PJSK、舞萌 DX、中二节奏、群聊管理与互动，并由身份绑定、权限、消息兼容和其他基础组件协同支撑。
 
@@ -59,7 +63,7 @@ features:
   <a href="/features/pjsk" class="support-card">
     <div class="support-info">
       <strong>PJSK</strong>
-      <span>查询、榜单、绑定、卡牌、歌曲、MySekai 与车队相关说明</span>
+      <span>修复中，预计下一个版本更新后恢复可用</span>
     </div>
   </a>
 
@@ -73,7 +77,7 @@ features:
   <a href="/features/chunithm" class="support-card">
     <div class="support-info">
       <strong>中二节奏</strong>
-      <span>B30、歌曲信息与谱面查询</span>
+      <span>修复中，预计下一个版本更新后恢复可用</span>
     </div>
   </a>
 
