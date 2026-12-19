@@ -141,7 +141,6 @@ if (!existsSync(homepage)) {
     '/features/pjsk',
     '/features/economy',
     '/features/tools',
-    '/features/minecraft',
     '/features/bot_update',
     '/projects/',
     '/collaboration'

@@ -1,6 +1,6 @@
 ---
 title: 通用工具与娱乐
-description: 群活统计、MC 服务器、群聊播报与常用生成器说明。
+description: 群活统计、群聊播报与常用生成器说明。
 ---
 
 # 通用工具与娱乐
@@ -33,16 +33,6 @@ description: 群活统计、MC 服务器、群聊播报与常用生成器说明�
 | `今日DAU` | 管理员查看日活人数 |
 
 </div>
-</div>
-
-<div class="mzk-card">
-  <h3>Minecraft 服务器</h3>
-
-  <div class="mzk-table-wrapper">
-    <p style="font-weight:bold;">
-      <a href="https://help.mizuki.top/features/mc_update.html" target="_blank" style="color:var(--vp-c-brand-1);text-decoration:underline;">👉 点我查看 </a>
-    </p>
-  </div>
 </div>
 
 ## 指令示例
@@ -80,9 +70,5 @@ description: 群活统计、MC 服务器、群聊播报与常用生成器说明�
   <div class="chat-demo-card">
     <div class="chat-demo-row user"><div class="chat-demo-bubble">悲报 需要维护</div><div class="chat-demo-avatar">我</div></div>
     <div class="chat-demo-row bot"><div class="chat-demo-avatar">Bot</div><div class="chat-demo-bubble">[生成悲报图片]</div></div>
-  </div>
-  <div class="chat-demo-card">
-    <div class="chat-demo-row user"><div class="chat-demo-bubble">mc status</div><div class="chat-demo-avatar">我</div></div>
-    <div class="chat-demo-row bot"><div class="chat-demo-avatar">Bot</div><div class="chat-demo-bubble">[返回 MC 服务器状态]</div></div>
   </div>
 </div>

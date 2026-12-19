@@ -107,8 +107,7 @@ const nav = [
       { text: '舞萌 DX 专项', link: '/features/maimai' },
       { text: '中二节奏 (Chuni)', link: '/features/chunithm' },
       { text: '经济系统', link: '/features/economy' },
-      { text: '通用工具与娱乐', link: '/features/tools' },
-      { text: 'Minecraft 服务器', link: '/features/minecraft' }
+      { text: '通用工具与娱乐', link: '/features/tools' }
     ]
   },
   {
@@ -127,7 +126,6 @@ const nav = [
     text: '更新与公告',
     items: [
       { text: '服务状态与公告', link: '/service-announcements' },
-      { text: 'MC 服务器更新', link: '/features/mc_update' },
       { text: 'Bot 更新日志', link: '/features/bot_update' }
     ]
   },
@@ -155,8 +153,7 @@ const sidebar = [
       { text: '舞萌 DX 专项', link: '/features/maimai' },
       { text: '中二节奏 (Chuni)', link: '/features/chunithm' },
       { text: '经济系统', link: '/features/economy' },
-      { text: '通用工具与娱乐', link: '/features/tools' },
-      { text: 'Minecraft 服务器', link: '/features/minecraft' }
+      { text: '通用工具与娱乐', link: '/features/tools' }
     ]
   },
   {
@@ -175,7 +172,6 @@ const sidebar = [
     text: '更新与公告',
     items: [
       { text: '服务状态与公告', link: '/service-announcements' },
-      { text: 'MC 服务器更新', link: '/features/mc_update' },
       { text: 'Bot 更新日志', link: '/features/bot_update' }
     ]
   },
@@ -284,7 +280,7 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#E97EB3' }],
     ['meta', { name: 'application-name', content: siteName }],
     ['meta', { name: 'apple-mobile-web-app-title', content: siteName }],
-    ['meta', { name: 'keywords', content: 'Amia_晓山瑞希, Amia Bot, Mizuki Bot, PJSK, Project Sekai, 舞萌DX, maimai, 中二节奏, 音游Bot, QQ Bot, 插件生态, 身份绑定, 权限系统, HongXingOS7, Minecraft, 帮助文档' }],
+    ['meta', { name: 'keywords', content: 'Amia_晓山瑞希, Amia Bot, Mizuki Bot, PJSK, Project Sekai, 舞萌DX, maimai, 中二节奏, 音游Bot, QQ Bot, 插件生态, 身份绑定, 权限系统, HongXingOS7, 帮助文档' }],
     ['meta', { name: 'author', content: 'Amia-Mizuki Dev Team' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: siteName }],

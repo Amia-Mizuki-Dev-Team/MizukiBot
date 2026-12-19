@@ -308,7 +308,7 @@ HongXing 将继续对 O3 固件、Online2 Quick Services 及 AuthLit Series 进�
 
 ## 2026 年 5 月 30 日：开发组维护调整
 
-- 因学业安排，`HX-Wrdzgzs` 与 `MC_FanBuFan` 暂停一线开发工作；
+- 因学业安排，`HX-Wrdzgzs` 暂停一线开发工作；
 - Bot 开发进入低频维护阶段，优先处理服务可用性、严重故障和必要的安全问题；
 - 该调整属于团队维护状态，不代表 Bot 功能在当日发生版本更新。
 
@@ -358,7 +358,6 @@ HongXing 将继续对 O3 固件、Online2 Quick Services 及 AuthLit Series 进�
 ## 公告与更新日志的边界
 
 - Bot 指令、插件、功能、兼容性和问题修复：查看 [Bot 更新日志](/features/bot_update)；
-- Minecraft 服务器版本与内容调整：查看 [MC 服务器更新](/features/mc_update)；
 - 服务器、网络、机房、团队维护、HongXing 产品和关联服务调整：保留在本页。
 
 历史公告只反映当时版本状态、计划和对外口径，不代表相关产品或功能目前仍然开放。涉及具体时间时，以后续注明日期的正式通知为准。

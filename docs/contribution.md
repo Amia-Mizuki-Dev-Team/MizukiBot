@@ -25,12 +25,6 @@ description: Amia_晓山瑞希维护团队、技术支持、数据支持、软�
     <span style="font-size: 12px; color: #faad14; font-weight: bold; display:block; margin-bottom: 5px;">开发顾问</span>
     <details style="font-size: 12px; opacity: 0.8;"><summary>状态</summary><p>暂停开发</p></details>
   </div>
-  <div class="mzk-dev-card" style="width: 100%; min-width: 0; box-sizing: border-box;">
-    <img src="/Picture/MC_FanBuFan.jpg" alt="MC FanBuFan 头像" style="width: 70px; height: 70px; border-radius: 50%; border: 2px solid #52c41a; object-fit: cover; margin: 0 auto;">
-    <h4 style="margin: 10px 0 5px; font-size: 1rem;">MC_FanBuFan</h4>
-    <span style="font-size: 12px; color: #52c41a; font-weight: bold; display:block; margin-bottom: 5px;">后勤管理</span>
-    <details style="font-size: 12px; opacity: 0.8;"><summary>介绍</summary><p>社区秩序维护<br>后勤调度与管理</p></details>
-  </div>
 </div>
 </div>
 <br>
@@ -45,7 +39,6 @@ description: Amia_晓山瑞希维护团队、技术支持、数据支持、软�
 | **网站设计** | Te:River / HX-Wrdzgzs |
 | **数据支持** | Te:River / HX-Wrdzgzs |
 | **软硬件支持** | HongXing (江苏) 技术团队 |
-| **特别鸣谢** | MC_FanBuFan |
 
 </div>
 </div>
