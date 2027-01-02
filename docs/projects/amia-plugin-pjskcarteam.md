@@ -1,6 +1,6 @@
 ---
 title: Amia Plugin PJSK CarTeam
-description: Amia_晓山瑞希 PJSK 协力车队自动广播插件。
+description: 了解 Amia-plugin-pjskcarteam 的 PJSK 协力车队广播与房间辅助能力，包括房间号与缺人数解析、允许群管理、跨群广播、满员标记和过期清理；成员管理等能力仍在规划中。
 ---
 
 # Amia Plugin PJSK CarTeam

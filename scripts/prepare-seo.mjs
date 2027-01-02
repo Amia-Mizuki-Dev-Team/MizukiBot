@@ -5,7 +5,7 @@ import { join, relative, resolve } from 'node:path'
 const DIST_DIR = resolve(process.argv[2] || 'docs/.vitepress/dist')
 const DOCS_DIR = resolve('docs')
 const REPO_DIR = resolve('.')
-const MIN_DESCRIPTION_LENGTH = 56
+const MIN_DESCRIPTION_LENGTH = 75
 const MAX_DESCRIPTION_LENGTH = 150
 const SITE_URL = 'https://help.mizuki.top'
 
@@ -53,8 +53,14 @@ for (const file of walk(DIST_DIR).filter(path => path.endsWith('.html'))) {
   const currentDescription = getMetaContent(html, 'name', 'description')
   const currentNormalized = normalizeWhitespace(decodeHtml(currentDescription || ''))
   const bodySummary = extractPageSummary(html)
-  const description = normalizeDescription(title, currentDescription, bodySummary)
   const sourceFile = resolveSourceFileFromBuiltFile(file)
+  const isNotFound = relative(DIST_DIR, file).replaceAll('\\', '/') === '404.html'
+  const description = isNotFound
+    ? '未找到您访问的 Amia_晓山瑞希帮助文档页面。可能是网址已变更或地址输入有误，请返回文档首页，通过导航或搜索查找机器人使用说明、功能指令、故障排查和最新服务公告。'
+    : normalizeDescription(title, currentDescription, bodySummary)
+  if (sourceFile && ([...currentNormalized].length < MIN_DESCRIPTION_LENGTH || [...currentNormalized].length > MAX_DESCRIPTION_LENGTH)) {
+    throw new Error(`${relative(REPO_DIR, sourceFile)}: 请编写 ${MIN_DESCRIPTION_LENGTH}–${MAX_DESCRIPTION_LENGTH} 字符的独立页面描述（当前 ${[...currentNormalized].length} 字符）`)
+  }
   const lastmod = sourceFile ? getGitLastmod(sourceFile) : null
 
   if (description !== currentNormalized) {

@@ -1,6 +1,6 @@
 ---
 title: Gensokyo NewQQ
-description: Mizuki 官方 Bot 使用的 QQ 官方机器人客户端与 OneBot 桥接组件。
+description: Gensokyo NewQQ 是 Amia 生态的 Go 语言 QQ 官方机器人客户端与 OneBot 协议桥接组件，文档介绍 Tencent BotGo 接入、HTTP API、WebSocket、WebUI 配置管理、ID 映射以及与 QBind 的关系。
 ---
 
 # Gensokyo NewQQ

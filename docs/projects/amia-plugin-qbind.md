@@ -1,6 +1,6 @@
 ---
 title: Amia Plugin QBind
-description: QQ 官方机器人环境下的真实 QQ 号绑定插件，依赖 Gensokyo 客户端的映射能力。
+description: Amia Plugin QBind 是 QQ 官方机器人真实身份绑定组件，文档介绍虚拟会话 ID 与真实 QQ 号的 Gensokyo 映射、绑定和解绑、二次确认、Markdown 按钮及供其他插件复用的身份解析接口。
 ---
 
 # Amia Plugin QBind

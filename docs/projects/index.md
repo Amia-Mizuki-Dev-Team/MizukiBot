@@ -1,6 +1,6 @@
 ---
 title: 项目生态
-description: Amia_晓山瑞希及 Amia-Mizuki Dev Team 当前 Bot、公开插件、客户端、协议组件、开发文档与关联项目总览。
+description: 浏览 Amia-Mizuki Dev Team 项目生态总览，了解 MizukiBot 文档站、PJSK 与舞萌 DX 插件、Android 客户端、QQ 身份绑定、OneBot 网关、权限与审计基础组件及 HongXingOS 关联项目的职责与状态。
 ---
 
 # 项目生态

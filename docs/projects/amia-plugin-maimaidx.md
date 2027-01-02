@@ -1,6 +1,6 @@
 ---
 title: Amia-plugin-maimaidx
-description: Amia_晓山瑞希 生态中的舞萌 DX 查分、分析与互动插件。
+description: Amia-plugin-maimaidx（原 lxns_b50）是 NoneBot2 舞萌 DX 查分与分析插件，介绍 LXNS 和 Diving-Fish 双数据源、B50、AP50、玩家分析、曲库、完成表、群聊互动及维护和绑定职责。
 ---
 
 # Amia-plugin-maimaidx

@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Amia_晓山瑞希｜QQ Bot 使用与项目文档
-description: Amia_晓山瑞希公开帮助文档，涵盖 PJSK、舞萌 DX、中二节奏、群聊互动、身份绑定、权限和相关项目状态。
+description: Amia_晓山瑞希（Mizuki Bot）官方 QQ 机器人帮助文档，提供 PJSK、舞萌 DX、中二节奏、群聊工具与虚拟经济系统的功能指南、账号绑定、接入配置、故障排查、服务公告、系统生命周期与项目生态说明。
 
 hero:
   name: "Amia_晓山瑞希"

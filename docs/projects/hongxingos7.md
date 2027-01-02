@@ -1,6 +1,6 @@
 ---
 title: HongXingOS 7
-description: HongXingOS 7 连接软件、硬件、服务与 Amia 生态，持续推进性能、兼容性与长期演进。
+description: 了解 HongXingOS 7 的技术演进与产品定位，包括从 HongXingOS 6 延续的兼容性思路、软件与硬件协同、资源调度、服务调用、系统性能，以及与 AuthLit、A81 和 Amia 生态的关联。
 ---
 
 # HongXingOS 7

@@ -1,6 +1,6 @@
 ---
 title: Amia Plugin PJSK Help
-description: PJSK 综合帮助与 Haruki/Sakura 后端指令网关。
+description: Amia-plugin-pjskhelp 是 PJSK 综合帮助与后端指令网关，介绍官方 Bot Markdown 菜单、普通 Bot 图片帮助、Haruki 与 Sakura 路由、WebSocket 连接、QBind 身份改写及维护边界。
 ---
 
 # Amia Plugin PJSK Help

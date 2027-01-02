@@ -1,6 +1,6 @@
 ---
 title: Amia Plugin Group (公告)
-description: Amia_晓山瑞希 智能公告系统，支持公告管理、自动广播、发送统计。
+description: Amia-plugin-group 是面向 Amia_晓山瑞希的公告管理与广播插件，文档介绍公告增删改查、跨群与私聊推送、防重复发送、覆盖率统计及管理指令，并注明现有实现和权限审计等后续完善事项。
 ---
 
 # Amia Plugin Group (公告)

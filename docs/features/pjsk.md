@@ -1,6 +1,6 @@
 ---
 title: PJSK 专项功能
-description: Project Sekai 查分、查榜、绑定、歌曲、卡牌、MySekai 与活动功能说明。
+description: Amia_晓山瑞希 Project Sekai（PJSK）功能文档，介绍群聊指令、服务器区服前缀、账号绑定与验证、成绩和榜单、歌曲与卡牌、MySekai、活动及数据上传入口；当前维护状态以正式公告为准。
 ---
 
 # Project Sekai 专项功能

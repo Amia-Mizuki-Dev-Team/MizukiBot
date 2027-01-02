@@ -1,6 +1,6 @@
 ---
 title: Amia_晓山瑞希更新日志
-description: Amia_晓山瑞希的功能新增、兼容性修改、问题修复和历史版本记录。
+description: 查看 Amia_晓山瑞希 QQ Bot 按月份整理的更新日志，了解 PJSK、中二节奏、舞萌 DX、Mizuki Sync、群内经济系统与基础组件的功能调整、兼容性改进、安全修复和历史维护记录。
 ---
 
 # Amia_晓山瑞希更新日志

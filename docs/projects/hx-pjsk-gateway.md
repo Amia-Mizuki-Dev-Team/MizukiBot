@@ -1,6 +1,6 @@
 ---
 title: HX-Pjsk-Gateway
-description: Project Sekai Web 查询网关，将 OneBot v11 数据能力转换为网页端 API 服务。
+description: HX-Pjsk-Gateway 是 Project Sekai 网页查询网关，介绍 React 与 FastAPI 架构、OneBot v11 查询桥接、Haruki 与 Sakura 数据节点、Echo 异步请求匹配、图片资源处理及项目维护范围。
 ---
 
 # HX-Pjsk-Gateway

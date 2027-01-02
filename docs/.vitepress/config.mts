@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 const siteUrl = 'https://help.mizuki.top'
 const siteName = 'Amia_晓山瑞希帮助文档'
-const siteDescription = 'Amia_晓山瑞希官方帮助文档，覆盖 PJSK、舞萌 DX、中二节奏、群聊功能、协议与身份组件、开发文档以及 HongXingOS7 等关联项目。'
+const siteDescription = 'Amia_晓山瑞希（Mizuki Bot）官方 QQ 机器人帮助文档，提供 PJSK、舞萌 DX、中二节奏、群聊工具与虚拟经济系统的功能指南、账号绑定、接入配置、故障排查、服务公告、系统生命周期与项目生态说明。'
 const siteImage = `${siteUrl}/Picture/banner.jpg`
 const siteLogoPath = '/Picture/logo.webp?v=animated-20260830a'
 const siteLogo = `${siteUrl}${siteLogoPath}`

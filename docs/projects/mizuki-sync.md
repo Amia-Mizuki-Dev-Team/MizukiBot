@@ -1,6 +1,6 @@
 ---
 title: Mizuki Sync Android
-description: 面向舞萌 DX 玩家设计的 Android 第三方客户端，基于 LXNS API 与后端数据清洗服务。
+description: Mizuki Sync Android 是面向舞萌 DX 玩家设计的第三方安卓客户端，文档介绍基于 LXNS API 的玩家资料、成绩查询与同步、曲库筛选、Kotlin 客户端和 FastAPI 后端的数据清洗与分工。
 ---
 
 # Mizuki Sync Android

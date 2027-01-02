@@ -1,6 +1,6 @@
 ---
 title: 中二节奏专项
-description: 中二节奏查分、查歌、B30 等功能的用法说明。
+description: Amia_晓山瑞希中二节奏（Chunithm）国服功能指南，介绍水鱼查分器数据来源、B30 与 R10、Rating 查询、歌曲 ID 和不同难度谱面查询指令。功能正在维护，恢复时间请以正式公告为准。
 ---
 
 # 中二节奏 (Chunithm)

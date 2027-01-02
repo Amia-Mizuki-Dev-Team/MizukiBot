@@ -3,7 +3,7 @@ import { extname, join, relative, resolve } from 'node:path'
 
 const DIST_DIR = resolve(process.argv[2] || 'docs/.vitepress/dist')
 const SITE_URL = 'https://help.mizuki.top'
-const MIN_DESCRIPTION_LENGTH = 56
+const MIN_DESCRIPTION_LENGTH = 75
 const INDEXNOW_KEY = 'e79ceab2280c3e9a4d8cdd92ec2fba44'
 const errors = []
 const warnings = []
@@ -87,7 +87,7 @@ for (const file of htmlFiles) {
 
 for (const [description, pages] of descriptions) {
   if (pages.length > 1) {
-    warnings.push(`重复 meta description（${pages.length} 页）：${pages.join(', ')}；内容：${description.slice(0, 90)}`)
+    errors.push(`重复 meta description（${pages.length} 页）：${pages.join(', ')}；内容：${description.slice(0, 90)}`)
   }
 }
 

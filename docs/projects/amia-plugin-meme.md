@@ -1,6 +1,6 @@
 ---
 title: Amia Plugin Meme
-description: Amia_晓山瑞希 表情包管理插件，支持上传、删除、溯源、锁定文件夹。
+description: 了解 Amia-plugin-meme 表情包与本地图库管理插件的项目定位、仓库入口及规划功能，包括随机表情、搜索与分类、上传删除、来源记录、文件夹锁定与管理员权限。插件主体仍待正式开发。
 ---
 
 # Amia Plugin Meme
